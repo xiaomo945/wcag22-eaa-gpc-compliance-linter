@@ -52,3 +52,7 @@ Most accessibility plugins check basic HTML tags only. This extension combines *
 
 ## Related Compliance Toolkits
 - **Full 2027 Developer & Compliance Toolkit Catalog**: [tryouraitools.com/kit/](https://tryouraitools.com/kit/?utm_source=github&utm_medium=readme&utm_campaign=wcag_eaa_gpc)
+
+## Feedback & Reviews
+
+Found a real issue caught before CI/prod? Please [leave a quick review on VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=flyinghippo.wcag22-eaa-gpc-compliance-linter&ssr=false#review-details) (or open a GitHub issue) so we can prioritize new checks.
