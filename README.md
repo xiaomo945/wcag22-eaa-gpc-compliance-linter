@@ -7,6 +7,11 @@
 - **GitHub Marketplace Action**: [github.com/marketplace/actions/wcag-2-2-aa-eu-eaa-us-gpc-compliance-linter](https://github.com/marketplace/actions/wcag-2-2-aa-eu-eaa-us-gpc-compliance-linter)
 - **Free Companion Web Tool**: [tryouraitools.com/tools/wcag-overlay-risk-gpc-speed-checker/](https://tryouraitools.com/tools/wcag-overlay-risk-gpc-speed-checker/?utm_source=github&utm_medium=readme&utm_campaign=wcag_eaa_gpc)
 
+```bash
+code --install-extension flyinghippo.wcag22-eaa-gpc-compliance-linter
+```
+
+
 Audit **WCAG 2.2 AA**, **EU European Accessibility Act (EAA)** overlay risks, and **US State Global Privacy Control (`Sec-GPC`)** opt-out gaps directly inside Cursor, Windsurf, VSCodium, and VS Code with **100% local zero-upload static scanning**. Company card friendly: instant Creem PDF/VAT receipt for 60-second expense reimbursement.
 
 | Tier | Capabilities Included | Price | Instant Action (Company Card VAT Receipt) |
